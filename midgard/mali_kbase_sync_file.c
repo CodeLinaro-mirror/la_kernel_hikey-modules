@@ -67,7 +67,6 @@ struct sync_file *kbase_sync_fence_out_create(struct kbase_jd_atom *katom, int s
 	struct dma_fence *fence;
 #endif
 	struct sync_file *sync_file;
-	int fd;
 
 	fence = kbase_fence_out_new(katom);
 	if (!fence)
