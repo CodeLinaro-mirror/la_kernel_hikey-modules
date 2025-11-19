@@ -25,8 +25,6 @@
 #ifndef _KBASE_H_
 #define _KBASE_H_
 
-#include <mali_malisw.h>
-
 #include <mali_kbase_debug.h>
 
 #include <linux/atomic.h>
@@ -38,6 +36,7 @@
 #include <linux/mutex.h>
 #include <linux/rwsem.h>
 #include <linux/sched.h>
+#include <linux/version.h>
 #if (LINUX_VERSION_CODE >= KERNEL_VERSION(4, 11, 0))
 #include <linux/sched/mm.h>
 #endif
@@ -47,6 +46,7 @@
 #include <linux/wait.h>
 #include <linux/workqueue.h>
 
+#include "mali_malisw.h"
 #include "mali_base_kernel.h"
 #include <mali_kbase_linux.h>
 
